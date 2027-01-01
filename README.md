@@ -53,28 +53,28 @@ The global web filtering and Secure Web Gateway (SWG) market is valued at roughl
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   **Network-wide DNS sinkhole**—blocks ads, trackers, and malicious domains at the DNS layer for every device on a network without client-side software. **Best for**: self-hosted network-wide DNS filtering with a mature web dashboard and community blocklist ecosystem.
 
-- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   **Open-source DNS provider specializing in blocking ads, trackers, and malicious domains**—independently audited and does not keep logs [citation:11]. **Best for**: network-wide DNS filtering with privacy and per-client parental/service controls—accepting that it is DNS-layer only.
 
-- **[HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists)** [![GitHub stars](https://img.shields.io/github/stars/hagezi/dns-blocklists?style=social&color=white)](https://github.com/hagezi/dns-blocklists/stargazers)  
+- **[HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists)** [![GitHub_Stars](https://img.shields.io/github/stars/hagezi/dns-blocklists?style=social&color=white)](https://github.com/hagezi/dns-blocklists/stargazers)  
   **Curated DNS blocklists**—blocks ads, trackers, telemetry, phishing, malware, scams, and unwanted domains across any region and every common DNS server, ad blocker, or VPN [citation:11]. **Best for**: supplying high-signal blocklists to Pi-hole, pfBlockerNG, AdGuard Home, or DNSCrypt-proxy.
 
-- **[DNSCrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
+- **[DNSCrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
   **Flexible DNS proxy with support for DNSCrypt v2, DNS-over-HTTPS, and Anonymized DNSCrypt**—allows advanced monitoring, filtering, caching, and client configuration [citation:11]. **Best for**: teams wanting encrypted DNS with filtering capabilities—accepting that it is a DNS proxy, not a full SWG.
 
-- **[Unbound](https://github.com/NLnetLabs/unbound)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
+- **[Unbound](https://github.com/NLnetLabs/unbound)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
   **Validating, recursive, caching DNS resolver**—fast and lean, incorporates modern features based on open standards [citation:11]. **Best for**: teams wanting a secure DNS foundation that can be combined with blocklists for filtering.
 
-- **[Squid](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+- **[Squid](https://github.com/squid-cache/squid)** [![GitHub_Stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
   **Web proxy cache with browser configuration support**—browsers can be configured manually, via PAC file, or via WPAD for automatic proxy detection [citation:13]. **Best for**: organizations wanting a mature proxy foundation for URL filtering—accepting that categorization rules must be supplied separately.
 
-- **[e2guardian](https://github.com/e2guardian/e2guardian)** [![GitHub stars](https://img.shields.io/github/stars/e2guardian/e2guardian?style=social&color=white)](https://github.com/e2guardian/e2guardian/stargazers)  
+- **[e2guardian](https://github.com/e2guardian/e2guardian)** [![GitHub_Stars](https://img.shields.io/github/stars/e2guardian/e2guardian?style=social&color=white)](https://github.com/e2guardian/e2guardian/stargazers)  
   **Powerful open-source web content filter**—listed in curated privacy/security software collections as a powerful open-source web content filter [citation:11]. **Best for**: organizations wanting a self-hosted content filter with active development—accepting that it requires proxy configuration and maintenance.
 
-- **[pfBlockerNG (pfSense package)](https://github.com/pfsense/pfSense-pkg-pfBlockerNG)** [![GitHub stars](https://img.shields.io/github/stars/pfsense/pfSense-pkg-pfBlockerNG?style=social&color=white)](https://github.com/pfsense/pfSense-pkg-pfBlockerNG/stargazers)  
+- **[pfBlockerNG (pfSense package)](https://github.com/pfsense/pfSense-pkg-pfBlockerNG)** [![GitHub_Stars](https://img.shields.io/github/stars/pfsense/pfSense-pkg-pfBlockerNG?style=social&color=white)](https://github.com/pfsense/pfSense-pkg-pfBlockerNG/stargazers)  
   **DNSBL filtering on pfSense**—intercepts DNS queries for blocked domains and returns a **sinkhole IP** (e.g., `10.10.10.1`) before any network connection is attempted [citation:12]. **Best for**: pfSense users wanting DNS-layer filtering before connections are established—accepting that it requires pfSense and manual list management.
 
 - **[Privoxy](https://www.privoxy.org/)**  
