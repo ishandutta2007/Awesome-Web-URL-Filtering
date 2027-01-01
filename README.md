@@ -1,6 +1,6 @@
 # Awesome-Web-URL-Filtering
 
-# Top Web & URL Filtering Ecosystem
+## Top Web & URL Filtering Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Secure Web Gateways, DNS-Layer Filtering & Self-Hosted Content Controls*  
